@@ -119,8 +119,8 @@ Models how concerns for relative standing (status) interact with career ambition
 
 **Anonymity and Identity Online**
 Florian Ederer, Paul Goldsmith-Pinkham, and Kyle Jensen.
-Revise & Resubmit: *Review of Economic Studies*.
-Uses IP address data and statistical techniques to de-anonymize posts on the Economics Job Market Rumors (EJMR) forum, linking posts to individual economists. Documents severe gender and racial harassment directed at job market candidates and junior faculty. The paper identifies the perpetrators' demographic and institutional characteristics and quantifies the chilling effects of harassment on victims' careers.
+Resubmitted: *Review of Economic Studies*.
+Uses data from Economics Job Market Rumors (EJMR) to study the supply of, and demand for, anonymous speech. Shows that the scheme by which EJMR generated usernames allows posters' contemporaneous IP addresses to be determined with high probability. Useful and harmful content was often supplied by the same posters, who came from all echelons of the profession. The audience rewarded content about specific people, especially women and people involved in scandals, but not toxic language. The paper does not identify individual posters.
 
 **Common Ownership Around the World**
 Miguel Antón, Florian Ederer, Mireia Giné, and Guillermo Ramirez-Chiang.
